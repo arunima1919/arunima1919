@@ -1,39 +1,49 @@
+
 # Hi, I'm Arunima 👋
 
-### Aspiring Data Analyst | Python | SQL | Excel | Power BI
+### Aspiring Python Developer | AI | Machine Learning | Deep Learning
 
-I'm a B.Tech Computer Science graduate interested in data analytics and business intelligence. I enjoy cleaning data, exploring datasets, and turning data into meaningful insights.
+I'm a B.Tech Computer Science graduate with a strong interest in Python development, Artificial Intelligence, Machine Learning, and Deep Learning. I enjoy building practical applications, developing intelligent models, and exploring how AI can be used to solve real-world problems.
 
 ## 🛠️ Technical Skills
 
 - **Programming:** Python
-- **Data Analysis:** Pandas, NumPy
+- **Data Processing:** Pandas, NumPy
+- **Machine Learning:** Scikit-learn, Classification, Regression, Feature Engineering, Model Evaluation
+- **Deep Learning:** CNN, TensorFlow
+- **Computer Vision:** OpenCV
+- **Data Visualization:** Matplotlib, Seaborn
 - **Database:** SQL, MySQL
-- **Analytics & Visualization:** Excel, Power BI
+- **Application Development:** Streamlit
 - **Tools:** Git, GitHub, Jupyter Notebook
 
-## 📊 Featured Projects
+## 🚀 Featured Projects
 
-### 1. [Cafe Sales Analysis](https://github.com/arunima1919/cafe-sales-analysis)
-A data analytics project focused on cleaning and analyzing cafe sales data to understand revenue, product performance, and customer transaction patterns.
+### 1. [Industrial Machine Failure Prediction](https://github.com/arunima1919/machine-failure-prediction)
 
-**Tools:** Python, Pandas, SQL, Excel
+A machine learning project that predicts potential industrial machine failures using the AI4I 2020 Predictive Maintenance dataset. Includes data preprocessing, feature engineering, handling imbalanced data, model training, evaluation, and a Streamlit application for predictions.
 
-### 2. [Olist E-commerce Analysis](https://github.com/arunima1919/ecommerce-sales-customer-performance-analysis)
-An e-commerce analytics project exploring customer behavior, order performance, and sales data to identify meaningful business insights.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, SMOTE, Streamlit
 
-**Tools:** SQL, Python, Pandas, Power BI
+### 2. [Café Sales Analysis](https://github.com/arunima1919/cafe-sales-analysis)
 
-### 3. [Blood Group Detection](https://github.com/arunima1919/bloodgroup-detection)
-An academic B.Tech project focused on blood group detection using the project's implemented methodology and technologies.
+A data analysis project focused on cleaning and exploring café sales data to understand revenue, product performance, and transaction patterns using Python and SQL.
 
-**Project type:** Academic project
+**Technologies:** Python, Pandas, SQL
 
-## 🎯 Currently Learning
+### 3. [Deep Learning Based Blood Group Detection Using Fingerprint](https://github.com/arunima1919/bloodgroup-detection)
 
-- Advanced SQL for data analysis
-- Excel and Power BI for business reporting
-- Practical data analytics and visualization
+An academic project exploring fingerprint-based blood group classification using a Convolutional Neural Network (CNN), with image preprocessing and a web application for predictions.
 
-I'm looking forward to opportunities where I can apply my analytical skills and continue learning.
+**Technologies:** Python, TensorFlow, CNN, OpenCV
 
+## 📚 Currently Learning
+
+- Python programming and Object-Oriented Programming
+- FastAPI and backend development
+- Building and integrating Machine Learning models into applications
+- Generative AI and AI-powered application development
+
+## 🎯 Career Interests
+
+I'm interested in opportunities in Python Development, Machine Learning Engineering, and AI Development where I can build practical applications, strengthen my engineering skills, and grow as a developer.
